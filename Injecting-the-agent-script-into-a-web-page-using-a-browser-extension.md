@@ -30,3 +30,9 @@ Tampermonkey runs a script against any URL you configure. Here's an example of t
     
 })();
 ```
+
+Having configured these two utilities, when I load https://www.w3schools.com/html/default.asp, I now find the following HTML snippet in the BODY of the page:
+
+```html
+<script type="text/javascript" src="https://localhost:9001/agent"></script>
+```
