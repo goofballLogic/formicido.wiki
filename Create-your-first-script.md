@@ -31,4 +31,4 @@ Click the "Run" button to run your 2-step path. You should see a path listing th
 
 Here's an example of how it may appear:
 
-(!https://github.com/goofballLogic/formicido/raw/master/assets/formicido-screenshot.png)
+![Sample of running the My first path](https://github.com/goofballLogic/formicido/raw/master/assets/formicido-screenshot.png)
