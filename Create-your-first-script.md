@@ -1,5 +1,7 @@
 Formicido scripts consist of one or more _paths_, each of which consist of one or more configured _steps_. A step is a piece of parameterisable code which can be configured and combined with other configured steps to make up a named _path_.
 
+
+
 ### 1. Create a "Navigate" step
 You will usually start your paths with a "Navigate" step - moving the browser to the start point of the user journey you wish to monitor.
 
@@ -32,3 +34,25 @@ Click the "Run" button to run your 2-step path. You should see a path listing th
 Here's an example of how it may appear:
 
 ![Sample of running the My first path](https://github.com/goofballLogic/formicido/raw/master/assets/formicido-screenshot.png)
+
+### 4. Create and run a script for your path
+
+Creating a script means you can run your path (or several paths) in a loop, so that this user journey is being continuously monitored.
+
+1. Click the "Scripts" link
+1. Click the "Create" link
+1. Give your script a name "My first script"
+1. Select your path in the checkbox list of paths
+1. Save
+
+Now you are ready to run the script. Note that when you start the run, the script will execute continuously until you stop it. Read the next set of instructions through before starting, so that you know how to stop it executing.
+
+1. Click the "New run..." link. This will start the script running.
+2. Watch the script executing a few times
+3. When ready, you can pause/stop the script by clicking the "Pause after this iteration" checkbox.
+
+When a script it paused, you can then click the "Proceed to next iteration..." link to continue the script run.
+
+Here's an example of how it might look:
+
+!(
