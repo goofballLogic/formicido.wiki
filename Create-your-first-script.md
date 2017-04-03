@@ -55,4 +55,4 @@ When a script it paused, you can then click the "Proceed to next iteration..." l
 
 Here's an example of how it might look:
 
-!(
+![Sample of running the My first script](https://github.com/goofballLogic/formicido/raw/assets/assets/formicido-script-screenshot.png)
