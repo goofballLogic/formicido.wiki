@@ -1,5 +1,16 @@
 Here's a quick and dirty guide to configuring and running a Formicido monitor in configuration mode.
 
+```bash
+mkdir monitor
+cd monitor
+mkdir data
+npm init
+npm install --save formicido
+vim index.js
+```
+
+Populate your index.js with:
+
 index.js:
 ```javascript
 const formicido = require( "formicido" );
@@ -15,10 +26,10 @@ formicido( config ).then( () =>
 
 );
 ```
-create a folder for data, install formicido, then run:
+
+To run the configuration app:
+
 ```bash
-mkdir data
-npm install formicido --save
 node index
 
 Running { port: 8888,
