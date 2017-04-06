@@ -31,7 +31,7 @@ formicido( config ).then( () =>
 To run the configuration app:
 
 ```bash
-npm start launch
+npm start launch --port 8888 --repo ./data
 
 Running { port: 8888,
   repo: { root: '/home/goofballLogic/src/my-project/monitor/data' } }
