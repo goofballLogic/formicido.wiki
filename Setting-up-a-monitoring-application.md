@@ -17,10 +17,15 @@ index.js:
 require( "formicido" );
 ```
 
-To run the configuration app:
-
+To run the configuration app, you can start it as a plain node script:
 ```bash
-npm start launch --port 8888 --repo ./data
+node index launch --port 8888 --repo ./data
+```
+
+or using npm:
+```bash
+npm start launch -- --port 8888 --repo ./data
+```
 
 Running { port: 8888,
   repo: { root: '/home/goofballLogic/src/my-project/monitor/data' } }
