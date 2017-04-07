@@ -14,7 +14,8 @@ Edit index.js to read:
 ```javascript
 require( "formicido" );
 ```
-### Go
+
+![](yes.png)
 
 Now you're ready to run the configuration app, either as a plain node script:
 ```bash
