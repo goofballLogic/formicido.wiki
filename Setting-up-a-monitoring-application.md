@@ -14,9 +14,9 @@ Edit index.js to read:
 ```javascript
 require( "formicido" );
 ```
+### Go
 
-
-Then you're ready to run the configuration app, either as a plain node script:
+Now you're ready to run the configuration app, either as a plain node script:
 ```bash
 node . launch --port 8888 --repo ./data
 ```
