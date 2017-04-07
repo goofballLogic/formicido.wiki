@@ -4,7 +4,11 @@ For this walk-through, I am using the following two utilities:
 2. Tampermonkey chrome extension: https://tampermonkey.net/
 
 ### local-ssl-proxy
-Although I am running my Formicido monitor over http on the default port: http://localhost:8888, the site into which I am injecting the agent is running https (https://www.w3schools.com). In order to avoid mixed-content errors, I need to proxy my localhost http traffic through an SSL proxy. I've opted to use https://github.com/cameronhunter/local-ssl-proxy for a zero-configuration approach. 
+Although I am running my Formicido monitor over http on the default port: http://localhost:8888, the site into which I am injecting the agent is running https (https://www.w3schools.com). In order to avoid mixed-content errors, I need to proxy my localhost http traffic through an SSL proxy. I've opted to use https://github.com/cameronhunter/local-ssl-proxy for a zero-configuration approach:
+
+```bash
+$ local-ssl-proxy --target 8888
+```
 
 ### Tampermonkey
 Tampermonkey runs a script against any URL you configure. Here's an example of the script I'm using:
