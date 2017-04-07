@@ -23,16 +23,17 @@ require( "formicido" );
 
 Now you're ready to run the configuration app, either as a plain node script:
 ```bash
-node . launch --port 8888 --repo ./data
+node . launch --port 8888 --repo ./data --origin http://localhost:8888
 ```
 
 or using npm:
 ```bash
-npm start launch -- --port 8888 --repo ./data
-```
+npm start launch -- --port 8888 --repo ./data --origin http://localhost:8888
 
-Running { port: 8888,
-  repo: { root: '/home/goofballLogic/src/my-project/monitor/data' } }
+Running { port: '8888',
+  host: '0.0.0.0',
+  origin: 'http://localhost:8888',
+  repo: './data' }
 Configuration fixture is running at: http://localhost:8888
 
 ```
