@@ -35,6 +35,8 @@ Tampermonkey runs a script against any URL you configure. Here's an example of t
 })();
 ```
 
+### Is it working?
+
 Having configured these two utilities, when I load https://www.w3schools.com/html/default.asp in its own browser tab, I now find the following HTML snippet in the BODY of the page:
 
 ```html
