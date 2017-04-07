@@ -30,5 +30,3 @@ For an example walk-through of running your script in headless mode, see the wik
 You can launch the metrics endpoint by browsing to /metrics. For example, the configuration mentioned above will expose metrics at http://localhost:8888/metrics. Even when running in "headless" mode, a web server is still started just to serve the metrics.
 
 You might recognise the metrics format as the text-version of Prometheus' exposition formats: https://prometheus.io/docs/instrumenting/exposition_formats/#format-variants-comparison
-
-![](https://github.com/goofballLogic/formicido/raw/assets/ants.jpg)
