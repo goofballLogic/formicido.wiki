@@ -10,9 +10,7 @@ vim index.js
 ```
 Note that the last step can also be completed with an editor like emacs although your productivity may suffer.
 
-Populate your index.js with:
-
-index.js:
+Edit index.js to read:
 ```javascript
 require( "formicido" );
 ```
