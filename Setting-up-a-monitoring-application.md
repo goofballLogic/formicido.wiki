@@ -15,9 +15,9 @@ Edit index.js to read:
 require( "formicido" );
 ```
 
+...
 ***
-
-![](https://github.com/goofballLogic/formicido/raw/assets/yes.png)
+...
 
 Now you're ready to run the configuration app, either as a plain node script:
 ```bash
