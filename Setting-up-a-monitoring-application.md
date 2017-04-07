@@ -14,18 +14,7 @@ Populate your index.js with:
 
 index.js:
 ```javascript
-const formicido = require( "formicido" );
-const config = {
-
-    port: 8888,
-    repo: { root: __dirname + "/data" }
-
-};
-formicido( config ).then( () =>
-
-    console.log( `Configuration fixture is running at: http://localhost:${config.port}` )
-
-);
+require( "formicido" );
 ```
 
 To run the configuration app:
