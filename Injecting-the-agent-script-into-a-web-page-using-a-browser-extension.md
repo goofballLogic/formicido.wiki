@@ -41,20 +41,10 @@ Having configured these two utilities, when I load https://www.w3schools.com/htm
 <script type="text/javascript" src="https://localhost:9001/agent"></script>
 ```
 
-To test that the script has loaded correctly, I run the following code from the developer console:
+I also note that the developer console reports that the agent is loaded:
 
-```javascript
-window.postMessage({}, "*");
 ```
-
-and I note that the developer console reports:
-```HTML
-Agent received >MessageEvent {isTrusted: true, data: Object, origin: "https://www.w3schools.com", lastEventId: "", source: Window...} https://www.w3schools.com https://localhost:9001
+Formicido agent loaded
 ```
-
-From this I see that the agent is receiving messages posted, that it is inpsecting their origin "https://www.w3schools.com" and comparing it with the origin it will accept "https://localhost:9001"
-
-This means that the agent is working.
-
 
 
