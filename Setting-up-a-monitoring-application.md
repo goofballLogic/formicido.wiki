@@ -16,7 +16,9 @@ require( "formicido" );
 ```
 
 <br />
+
 ***
+
 <br />
 
 Now you're ready to run the configuration app, either as a plain node script:
