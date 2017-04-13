@@ -1,0 +1,15 @@
+## Dev environment
+The primary development environment for Formicido is the Cloud9 online IDE: https://ide.c9.io
+
+## env.sh
+Some of the run-scripts in the package.json file will attempt to execute a shell script named `env.sh`. This shouldn't be checked in to github as it is designed to hold your credentials, in addition to initialising the execution environment.
+
+An example env.sh follows:
+
+```bash
+export BROWSERSTACK_ACCESS_KEY=" . . . "
+export BROWSERSTACK_USERNAME=" . . . "
+. $NVM_DIR/nvm.sh
+nvm use 6.4
+mkdir -p ./data
+```
