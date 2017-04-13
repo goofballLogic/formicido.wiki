@@ -1,5 +1,4 @@
-## Dev environment
-The primary development environment for Formicido is the Cloud9 online IDE: https://ide.c9.io
+The primary development environment for Formicido is the Cloud9 online IDE: https://ide.c9.io. Development should be possible in any node.js environment, although please note the environment variables inspected in `config.js`
 
 ## env.sh
 Some of the run-scripts in the package.json file will attempt to execute a shell script named `env.sh`. This shouldn't be checked in to github as it is designed to hold your credentials, in addition to initialising the execution environment.
