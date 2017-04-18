@@ -11,5 +11,5 @@ For the rest of the walk-through we are assuming that you have renamed your scri
 To run your script in headless mode you can do:
 
 ```bash
-npm start run my-first-script --repo ./data --diagnostics ./data
+npm start -- run --repo ./data --diagnostics ./data my-first-script
 ```
