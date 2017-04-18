@@ -13,3 +13,9 @@ To run your script in headless mode you can do:
 ```bash
 npm start -- run --repo ./data --diagnostics ./data my-first-script
 ```
+
+or
+
+```bash
+node . run --repo ./data --diagnostics ./data my-first-script
+```
