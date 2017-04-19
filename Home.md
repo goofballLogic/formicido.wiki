@@ -2,6 +2,8 @@
 ## Getting started
 Formicido is a library which contains an express.js web application which can be used for configuring your scripts. Here's a quick-start guide to running the configuration app: https://github.com/goofballLogic/formicido/wiki/Setting-up-a-monitoring-application
 
+There's a video showing me installing formicido here: https://github.com/goofballLogic/formicido/blob/assets/formicido-install.mp4?raw=true
+
 ## Design-time requirements
 
 Once your script is created, it can be run in a headless browser. However, while creating the script, you may want to use the configuration interface, which places certain requirements on your application:
