@@ -1,5 +1,8 @@
 Here are some screencasts which may help:
 
+### Installing Formicido
+https://github.com/goofballLogic/formicido/blob/assets/formicido-install.mp4?raw=true
+
 ### Using the interface to test out a step
 https://github.com/goofballLogic/formicido/blob/assets/trying-out-a-first-step.mp4?raw=true
 
